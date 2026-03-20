@@ -1,0 +1,6 @@
+user_id,screen_time,app_switches,notifications,sleep_hours,stress_score,stress_level,insight
+1,6,40,80,7.0,0.0,Low,Healthy usage pattern. Keep maintaining balance.
+2,10,120,200,4.0,86.0,High,High stress detected due to excessive screen time and low sleep.
+3,4,20,30,8.0,0.0,Low,Healthy usage pattern. Keep maintaining balance.
+4,8,90,150,5.0,47.0,Medium,Moderate stress. Try reducing notifications and screen exposure.
+5,12,150,300,,100.0,High,High stress detected due to excessive screen time and low sleep.

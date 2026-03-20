@@ -1,0 +1,3 @@
+ pip show streamlit
+
+python -m streamlit run app.py
